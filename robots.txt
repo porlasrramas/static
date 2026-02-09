@@ -1,0 +1,2 @@
+User-agent: * Disallow:
+Sitemap: https://caballeroluis.com/sitemap_index.xml
